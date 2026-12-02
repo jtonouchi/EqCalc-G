@@ -56,7 +56,7 @@ This Privacy Policy may be updated periodically. Continued use of the App after 
 
 ## 9. Contact
 
-If you have questions about the Terms or this Privacy Policy, contact the developer at: jontonouchi.eqcalc@gmail.com
+If you have questions about the Terms or this Privacy Policy, contact the developer at: support@jtsimulation.com
 
 
 
