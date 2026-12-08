@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last Updated: February 6, 2026*
+*Last Updated: December 8, 2026*
 
 Your privacy matters. This Privacy Policy explains what information EqCalc-G ("the App") collects and how it is used.
 
@@ -36,7 +36,7 @@ The App uses RevenueCat to manage non‑consumable purchases. RevenueCat may pro
 *	Purchases receipts
 *	Anonymous transaction identifiers
 
-These are handled through Apple’s in‑app purchase system. The App itself does not receive or store personal information.
+These are handled through your app store's in‑app purchase system (Apple App Store or Google Play Store). The App itself does not receive or store personal information.
 
 ## 6. No Third-Party Tracking
 
