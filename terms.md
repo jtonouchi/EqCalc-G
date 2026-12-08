@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-*Last Updated: February 6, 2026*
+*Last Updated: December 8, 2026*
 
 Welcome to this gaseous chemical equilibrium calculator app, EqCalc-G ("the App"). By downloading or using the App, you agree to the following Terms & Conditions. If you do not agree, please discontinue use.
 
@@ -87,7 +87,7 @@ The App offers:
 
 	*	Fixed entropy and volume
 
-Purchases are processed through **RevenueCat**, which uses Apple’s in‑app purchase system.
+All in-app purchases and subscriptions are processed directly through your Apple App Store or Google Play Store account, and are managed via RevenueCat. Payment, billing, and refund policies are governed by the respective app store's terms.
 
 ## 8. Restoring Purchases
 
@@ -101,7 +101,7 @@ If you reinstall the App or switch devices, you may restore your Plus upgrade:
 
 	4. Tap **Restore Purchase**
 
-This uses RevenueCat and Apple’s App Store system to verify your previous non‑consumable purchase.
+This uses RevenueCat and Apple’s App Store or Google Play Store system to verify your previous non‑consumable purchase.
 
 ## 9. Clipboard Usage
 
